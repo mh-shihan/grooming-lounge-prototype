@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Grooming Lounge Lifestyle Salon</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Theme Config -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#d411d4",
+              "background-light": "#f8f6f8",
+              "background-dark":
+                "#120a12" /* Adjusted slightly darker for deep luxury feel matching prompt context */,
+              "surface-dark": "#1e141e",
+            },
+            fontFamily: {
+              display: ["Manrope", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+              xl: "1.5rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden"
+  >
+    <!-- Sticky Navigation Bar -->
+    <nav
+      class="sticky top-0 z-50 w-full backdrop-blur-md bg-background-light/80 dark:bg-background-dark/80 border-b border-gray-200 dark:border-white/10"
+    >
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-10">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <div class="flex items-center gap-3">
+            <div class="size-8 text-primary">
+              <svg
+                fill="none"
+                viewbox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold tracking-tight">Grooming Lounge</h2>
+          </div>
+          <!-- Desktop Links -->
+          <div class="hidden md:flex items-center gap-8">
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#home"
+              >Home</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#services"
+              >Services</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#gallery"
+              >Gallery</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#testimonials"
+              >Reviews</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#about"
+              >About</a
+            >
+            <a
+              class="text-sm font-medium hover:text-primary transition-colors"
+              href="#contact"
+              >Contact</a
+            >
+          </div>
+          <!-- CTA Button -->
+          <button
+            class="hidden md:flex bg-primary hover:bg-primary/90 text-white text-sm font-bold px-6 py-2.5 rounded-xl transition-all shadow-[0_0_15px_rgba(212,17,212,0.3)]"
+          >
+            Book Now
+          </button>
+          <!-- Mobile Menu Icon -->
+          <button class="md:hidden p-2 text-white">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="relative min-h-[90vh] flex items-center justify-center overflow-hidden"
+    >
+      <!-- Background Image with Gradient Overlay -->
+      <div
+        class="absolute inset-0 z-0 bg-cover bg-center"
+        data-alt="Dark moody salon interior with barber styling hair"
+        style="
+          background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjMIQdYWJ_iMVNV0u_6-azPlQPzz1FUDw9bEIoDjLRcj0U0LXLjrU0oqBUXg43ce7BAQXGm56UXFPWrQnL9iKA4BwI2H8q9x-xarkKQJ1amYRFzgnOrh52-fwvY3p0cXbhH8pY0M-eIt_GzoeZ_XevyXnVWR30w9X5nVdU_3R4e-DEkL9saQ61vGHo_shBnZk2cG4qxEtcxH5O45cMB-AT9W4INHzErN-_nYg2OoEG_RDN3YyacnPr_SU3aZ0JTXL60fezEzJoLZM');
+        "
+      ></div>
+      <div
+        class="absolute inset-0 z-0 bg-gradient-to-t from-background-dark via-background-dark/80 to-background-dark/40"
+      ></div>
+      <div
+        class="absolute inset-0 z-0 bg-gradient-to-r from-background-dark/90 via-transparent to-background-dark/90"
+      ></div>
+      <div
+        class="layout-container relative z-10 w-full px-4 sm:px-10 py-20 flex flex-col items-center text-center max-w-[960px] mx-auto"
+      >
+        <h1
+          class="text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6"
+        >
+          <span
+            class="bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-primary"
+            >Your Style,</span
+          ><br />
+          <span class="text-primary">Our Expertise</span>
+        </h1>
+        <p
+          class="text-lg md:text-xl text-gray-200 font-medium max-w-2xl mb-4 leading-relaxed"
+        >
+          Experience premium grooming and beauty services at Grooming Lounge
+          Lifestyle Salon — where modern style meets expert care.
+        </p>
+        <p
+          class="text-gray-400 text-sm md:text-base max-w-xl mb-10 leading-relaxed"
+        >
+          From precision haircuts to rejuvenating treatments, we deliver
+          personalized grooming experiences for men and women in Eastern
+          Pallabi, Mirpur.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+          <button
+            class="flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-base font-bold h-12 px-8 rounded-xl transition-all shadow-[0_4px_20px_rgba(212,17,212,0.4)] hover:scale-105"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >calendar_month</span
+            >
+            Book Appointment
+          </button>
+          <button
+            class="flex items-center justify-center gap-2 bg-transparent border border-white/20 hover:border-primary hover:bg-primary/10 text-white text-base font-bold h-12 px-8 rounded-xl transition-all backdrop-blur-sm"
+          >
+            <span class="material-symbols-outlined text-[20px]">call</span>
+            Call Now: 01850-555153
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Services Section -->
+    <section
+      id="services"
+      class="py-24 px-4 sm:px-10 bg-background-light dark:bg-background-dark relative"
+    >
+      <div class="max-w-[1100px] mx-auto">
+        <div class="flex flex-col gap-4 mb-16 text-center md:text-left">
+          <h2 class="text-primary font-bold tracking-widest uppercase text-sm">
+            Our Menu
+          </h2>
+          <h3
+            class="text-3xl md:text-5xl font-bold text-slate-900 dark:text-white"
+          >
+            Premium Services
+          </h3>
+          <p class="text-slate-600 dark:text-gray-400 max-w-2xl">
+            We offer a wide range of services designed to help you look and feel
+            your best.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service Card 1 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 hover:border-primary/50 transition-all duration-300"
+          >
+            <div
+              class="h-48 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+              data-alt="Man getting a haircut in a modern barbershop"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCUmvXZYyqnXCmJU4CS-4sHMjgTpRQHmVzEsDjyjvE2FaqmJBmoKk5Ff5EGDfiMRkOXzwBbD4NbxdVCIjeej3d5GUfcapPXjI-ItVecmtVITu2oeIlLIaO2zBelZfYnt-4EKohWRPZnZyYr9py7FxDj0wdsBq12k-HlHzWQjGsqArbH_vtP7Og-rd3FiHvg9mvm7gdZvllLhai1TMmcEjrwyCuhpD0CRHbUIrDcrJPzgsbAkgTk58B_ssuy2jLRuzMXQj2FAsSyFT0');
+              "
+            ></div>
+            <div class="p-6 relative z-10 bg-white dark:bg-surface-dark">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+                  Hair Styling
+                </h4>
+                <span class="material-symbols-outlined text-primary"
+                  >content_cut</span
+                >
+              </div>
+              <p
+                class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4"
+              >
+                Expert cuts, personalized styling, and color treatments for men
+                and women.
+              </p>
+              <a
+                class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                href="#"
+              >
+                View Prices
+                <span class="material-symbols-outlined text-[16px] ml-1"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+          <!-- Service Card 2 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 hover:border-primary/50 transition-all duration-300"
+          >
+            <div
+              class="h-48 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+              data-alt="Woman receiving a facial skin treatment"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQrvv9Q0Frs6uGIxjW4aHjH4QLGlUt92yKdhRGLMF_Ou58hquS9JQ-C7g4xOrrL9Qz-meOtnEW5MfLMyB7b45ZoYkql-VvQw7-i0kxC4mRhitbEpPTMEVAMFp_nWsRNmNJMWGgm8QZ2lysowaVZbDbO6dMoh0E7rB11y3hkumkSrzc_u2wfOxv_0TWt3ol1TsNh4ockIIrjUP0foIadzAd6mh5mZof4Iv9bOC_Oo-W-f8e9V87dKMkSXER5tqitpVYDvs6wYsia5s');
+              "
+            ></div>
+            <div class="p-6 relative z-10 bg-white dark:bg-surface-dark">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+                  Skin Treatments
+                </h4>
+                <span class="material-symbols-outlined text-primary">face</span>
+              </div>
+              <p
+                class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4"
+              >
+                Rejuvenating facials, scrubs, and comprehensive skin care
+                therapies.
+              </p>
+              <a
+                class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                href="#"
+              >
+                View Prices
+                <span class="material-symbols-outlined text-[16px] ml-1"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+          <!-- Service Card 3 -->
+          <div
+            class="group relative overflow-hidden rounded-2xl bg-white dark:bg-surface-dark border border-gray-100 dark:border-white/5 hover:border-primary/50 transition-all duration-300"
+          >
+            <div
+              class="h-48 w-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700"
+              data-alt="Barber trimming a beard with precision"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBl_Z5d4lKalpjTAAkV8XHhQREaJXm-yUOjXqsRxUlfAmR1nmKivcI9Ut2KjMxuYFgq_4ChL-9xgjiqNLb8Cmi3DwSw-qkC-BWKYOjEvtKUc813Mq0hWnS_maKxVbphO4fUwNiVff3bEG7X772j4_gLU99pJPuVt_KulmhJh8mS4nZsgLz01wP9MyMHReSflRD06vKynKMXmLUjGHm2SsJ3y7hdXFMSq5403kCTeXHjBj4aGbZE29lqjZKNPNZ-PEo5_uWJa5gK5DE');
+              "
+            ></div>
+            <div class="p-6 relative z-10 bg-white dark:bg-surface-dark">
+              <div class="flex justify-between items-start mb-2">
+                <h4 class="text-xl font-bold text-slate-900 dark:text-white">
+                  Beard Grooming
+                </h4>
+                <span class="material-symbols-outlined text-primary"
+                  >masks</span
+                >
+              </div>
+              <p
+                class="text-slate-600 dark:text-gray-400 text-sm leading-relaxed mb-4"
+              >
+                Precision beard trims, shaping, and hot towel grooming services.
+              </p>
+              <a
+                class="inline-flex items-center text-primary text-sm font-bold hover:underline"
+                href="#"
+              >
+                View Prices
+                <span class="material-symbols-outlined text-[16px] ml-1"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Section (Masonry-ish Grid) -->
+    <section
+      id="gallery"
+      class="py-24 px-4 sm:px-10 bg-white dark:bg-surface-dark"
+    >
+      <div class="max-w-[1100px] mx-auto">
+        <div
+          class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6"
+        >
+          <div>
+            <h2
+              class="text-primary font-bold tracking-widest uppercase text-sm mb-2"
+            >
+              Our Portfolio
+            </h2>
+            <h3
+              class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white"
+            >
+              Recent Masterpieces
+            </h3>
+          </div>
+          <button
+            class="hidden md:block px-6 py-2 rounded-lg border border-gray-300 dark:border-white/20 text-sm font-bold hover:bg-slate-100 dark:hover:bg-white/5 transition-colors"
+          >
+            View All Gallery
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 grid-rows-2 gap-4 h-[600px] md:h-[500px]"
+        >
+          <!-- Large Image -->
+          <div
+            class="col-span-2 row-span-2 relative rounded-xl overflow-hidden group"
+          >
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+              data-alt="Stylish modern haircut side view"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDi4rNOxJkxM-Pl7Dde8I-J2vSm2GAq5F2N_UOUuz-SZOJyGTmtrm-UAa0OIJ2caOfQV1O_6jVOB6mwMWHswmSGjMYRJUPA-2KYEsH8FFKrmXQXu1RsvTxn9GNDBpzkM37s-HDmSeMw3TT_M1xmxt9oAhPxKDzGIbDRH9fhjs391ci19mOmamw2zc_aCsFZ6z7eloTZ0oiKuUni9O-FIpghdkVk7kY-L7E_q7Ovej4wNh9dCgCuUkrkQvROhjnC41FwbzxZ7BrCRgU');
+              "
+            ></div>
+            <div
+              class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"
+            ></div>
+            <div class="absolute bottom-4 left-4 p-2">
+              <p class="text-white font-bold text-lg drop-shadow-md">
+                Modern Fade
+              </p>
+            </div>
+          </div>
+          <!-- Small Image 1 -->
+          <div
+            class="col-span-1 row-span-1 relative rounded-xl overflow-hidden group"
+          >
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+              data-alt="Beard trimming close up"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkjaPy1EFCpuLjmX0b6EmJzmpuQqjQwRV9UczpxLx1XDCCDHVF5tAlbbp2jLpwhVbM4fkKC-uNYwBTPS5TmfRCnlvOQ9jI8dtr5MaoKqZ3yQZ71vXQ0ekA-Ey5KYbH2_5k201Jrrlv6oQe8CWAG3rAMvwsTaj9oJ2NY-q5f_r-b3EO0Utm-kNAjLZW22Ioqpa5_K0736Z5kBPTsMMx6gZfXU4bakxA3M3DSsDeMMUa1FjsRRkXZ9YAobNtK8HvKKwgAmyJW2s_pgI');
+              "
+            ></div>
+          </div>
+          <!-- Small Image 2 -->
+          <div
+            class="col-span-1 row-span-1 relative rounded-xl overflow-hidden group"
+          >
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+              data-alt="Hair washing station in salon"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSDqs36uMnEZfybnrJVdyZFGFx89FI3IbOO-SD5W3XSYo4qY6QACKAXlc-yoyylnoMWwN-I0JxXhAVNBJjs8dxmIvIAr42RQbLMNSeEwS2cFBSW6fo2mTHao4D19iXZQwJS6rSSZssn024KUlQl6V_01H3pPcBQbF4vuD58HmxlbG60sLOT9tJhfnfAcFgpLb3pmycQ402fMRf9KAf2XlpDdQBUKDkk9BUJpL9LPeG4vqU0rOsXaPqKDDfvFnSH-MXFOxaV3kYm-g');
+              "
+            ></div>
+          </div>
+          <!-- Wide Small Image -->
+          <div
+            class="col-span-2 row-span-1 relative rounded-xl overflow-hidden group"
+          >
+            <div
+              class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+              data-alt="Collection of barber tools scissors and combs"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9YeB2Aq0rs7awT1fE2aaTWzTXF3eunxZziX1j-kwZoFe2iUZxJbCfmpv7Jdf3Ac_OVnQx9_WtA_oY_DxlKUFJ5EHLnJpv8PIDBnpaC_JU-jUoN4pij2HZL_5dPxTxlsssFUp5xpELflwk5A2GNlIvinHGI_7KpovBj5eB_HsF2J0R2BFonqVp2CCWkrbrTmIo00UjNvSfhXuiFnTTNKBmAjlGNq9h7LG37lSqA_2ZEihKtqekBTiKZNJ-qZmJ865DNgnV-v_LHh4');
+              "
+            ></div>
+            <div class="absolute bottom-4 left-4 p-2">
+              <p class="text-white font-bold text-sm drop-shadow-md">
+                Premium Tools
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="mt-6 w-full md:hidden px-6 py-3 rounded-lg border border-gray-300 dark:border-white/20 text-sm font-bold hover:bg-slate-100 dark:hover:bg-white/5 transition-colors"
+        >
+          View All Gallery
+        </button>
+      </div>
+    </section>
+    <!-- Testimonials -->
+    <section
+      id="testimonials"
+      class="py-24 px-4 sm:px-10 bg-background-light dark:bg-background-dark"
+    >
+      <div class="max-w-[1100px] mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold mb-4">Client Love</h2>
+          <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Review 1 -->
+          <div
+            class="bg-white dark:bg-[#1a121a] p-8 rounded-2xl shadow-sm border border-transparent dark:border-white/5 relative"
+          >
+            <span
+              class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4"
+              >format_quote</span
+            >
+            <div class="flex gap-1 text-yellow-500 mb-4">
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+            </div>
+            <p class="text-slate-600 dark:text-gray-300 mb-6 relative z-10">
+              "Best salon in Mirpur! The attention to detail is unmatched. I got
+              a fade and beard trim, and I've never looked better."
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="size-10 rounded-full bg-gray-300 dark:bg-gray-700 overflow-hidden"
+              >
+                <img
+                  alt="Avatar of Rahman"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlx6gT1HOAZ36KTstItYP8nXI8km_FzDfw2zYznuAz7Xi7Is6ey7i6QcFod4MSekF3ce2lAjWSLGDVnOtLEf3rtkaTEUNtC9kF67PncWyULN7WUn9c6CgnFZUasX7KtzOWHv4xNh3wpvJ6sYs5yHT8V-YVXrJs7BZAjsZ5cH9a_lKUazJ0bWZ2iMQiZ6vPqz49iN97X3zNZBtP7NJON1jvNFi1pBWyi9ZKduFnbr3yqEOTnOgJmv4RQyPQejh9QmJmpKjUQEcbQ0U"
+                />
+              </div>
+              <div>
+                <p class="font-bold text-sm">Rahman S.</p>
+                <p class="text-xs text-gray-500">Regular Client</p>
+              </div>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div
+            class="bg-white dark:bg-[#1a121a] p-8 rounded-2xl shadow-sm border border-transparent dark:border-white/5 relative"
+          >
+            <span
+              class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4"
+              >format_quote</span
+            >
+            <div class="flex gap-1 text-yellow-500 mb-4">
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+            </div>
+            <p class="text-slate-600 dark:text-gray-300 mb-6 relative z-10">
+              "Incredible atmosphere and very professional staff. The skin
+              treatment was so relaxing. Highly recommended!"
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="size-10 rounded-full bg-gray-300 dark:bg-gray-700 overflow-hidden"
+              >
+                <img
+                  alt="Avatar of Sarah"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSsV_2suKACt-W702wmdurFyyYoHRtVvneYB4IldrAw7-kFohFKhgicmPbLZS4aDmMYCOQ1mqW66gGKEoZqlxfLQDR3RoLPNASH6RbIovSxRHL2ewVuaeklB_pWxdk-1-xDQ1YfrRNuDEc44MkJXiaDtoJBvk1inErZBxAcpqjPSYY8GTumhEdFgOSVkT_653VBe2ZB1K6U-yUgrZolsFHqiWPBY-P6W8qKsl3uGa7Fx9DCrNIJEANYrI8kxUSDGR6-Fx45DlyHL0"
+                />
+              </div>
+              <div>
+                <p class="font-bold text-sm">Sarah K.</p>
+                <p class="text-xs text-gray-500">New Customer</p>
+              </div>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div
+            class="bg-white dark:bg-[#1a121a] p-8 rounded-2xl shadow-sm border border-transparent dark:border-white/5 relative"
+          >
+            <span
+              class="material-symbols-outlined text-primary/20 text-6xl absolute top-4 right-4"
+              >format_quote</span
+            >
+            <div class="flex gap-1 text-yellow-500 mb-4">
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star</span>
+              <span class="material-symbols-outlined text-sm">star_half</span>
+            </div>
+            <p class="text-slate-600 dark:text-gray-300 mb-6 relative z-10">
+              "Finally found a place that understands modern styling. Great
+              service and the booking process was super easy."
+            </p>
+            <div class="flex items-center gap-3">
+              <div
+                class="size-10 rounded-full bg-gray-300 dark:bg-gray-700 overflow-hidden"
+              >
+                <img
+                  alt="Avatar of Tanvir"
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw1ibNw7Ok1R5jkkuTDW-LuNoHUaZ_uL1jMPlLKFioVPdaD03ZeHWsfBugepYgPqr0VzJn4LSJu84a4EvGy-S8unrH0eStj3tO8J3VWh4fiiu9-Cv1ZIVU1TWnJnMPaGmHjmrma-x6GZ5F2qAI_I8Oh1WG_IzScTJEtHRrztKePMkDoWkWjpceqZfDL7nt-TZLxOPQA7SzOax_JXKyWrpaGF-eWbqFxyAwLcqL0burcTVZhe7LF0H-6P0DrQfEn9u6ww14iZ8SHdo"
+                />
+              </div>
+              <div>
+                <p class="font-bold text-sm">Tanvir H.</p>
+                <p class="text-xs text-gray-500">VIP Member</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 md:px-8">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Text Content -->
+          <div class="flex flex-col gap-6 order-2 lg:order-1">
+            <div
+              class="inline-flex items-center gap-2 text-primary uppercase tracking-widest text-xs font-bold bg-primary/10 w-fit px-3 py-1 rounded-full border border-primary/20"
+            >
+              <span class="material-symbols-outlined text-sm">diamond</span>
+              Premium Lifestyle Salon
+            </div>
+            <h1
+              class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight text-white glow-text"
+            >
+              About <br />
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-purple-400 to-white"
+                >Grooming Lounge</span
+              >
+            </h1>
+            <div
+              class="space-y-6 text-gray-300 text-lg leading-relaxed font-light"
+            >
+              <p>
+                Welcome to Grooming Lounge Lifestyle Salon, your trusted
+                destination for premium grooming and beauty services in Eastern
+                Pallabi, Mirpur. We believe grooming is more than a service—it's
+                a lifestyle.
+              </p>
+              <p>
+                Our skilled stylists and grooming experts are dedicated to
+                delivering personalized experiences tailored to your unique
+                style and preferences. Whether you're looking for a sharp
+                haircut, modern styling, or relaxing treatments, we ensure every
+                visit leaves you confident and refreshed.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-4 mt-4">
+              <div
+                class="flex items-center gap-2 bg-surface-dark border border-surface-border px-4 py-2 rounded-lg"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="text-sm font-medium text-white"
+                  >Skilled Stylists</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-2 bg-surface-dark border border-surface-border px-4 py-2 rounded-lg"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="text-sm font-medium text-white"
+                  >Premium Products</span
+                >
+              </div>
+              <div
+                class="flex items-center gap-2 bg-surface-dark border border-surface-border px-4 py-2 rounded-lg"
+              >
+                <span class="material-symbols-outlined text-primary"
+                  >check_circle</span
+                >
+                <span class="text-sm font-medium text-white">Modern Tech</span>
+              </div>
+            </div>
+          </div>
+          <!-- Hero Image Grid -->
+          <div class="relative order-1 lg:order-2 h-full min-h-[400px]">
+            <div class="grid grid-cols-2 gap-4 h-full">
+              <div class="flex flex-col gap-4 mt-12">
+                <div
+                  class="bg-surface-dark rounded-2xl overflow-hidden aspect-[3/4] shadow-2xl border border-surface-border group"
+                >
+                  <div
+                    class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Barber cutting hair with precision in dark moody lighting"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCoDQGUD_RLKsTU6AEPHo6tKqu-nWLz7LMqK07VPrL-2nwMIPqbUc-BqmB3-VhJYOmfLgel2dSaL9_hX4Y5Skxwc4jXRyOGulrDa186jHEPKdEBrD426dkFI8euKIpxJ-fB8lwEAJgLEYWxpk9hnTjXqCDQpQsPfyQZ97ug7LXTj4yCvT4bswpd3Fe9agl0Z4alXKfeGKocjFVIuHPfYb8ZtDrq_NBH1H2r6K_bOz9dPZBUfmwLIN84i15biaIgwhZiubnYwf5U0wg');
+                    "
+                  ></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-4">
+                <div
+                  class="bg-surface-dark rounded-2xl overflow-hidden aspect-[3/4] shadow-2xl border border-surface-border group"
+                >
+                  <div
+                    class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                    data-alt="Close up of premium grooming products on a shelf"
+                    style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYF1vgywL8dPn6Jsq1o5t0_81vqJnxxW8hgXKg74m_zahlGXLDmAL1LdP5m1x2VRo6oSMyIRGCQCW1JuEnr3xcz5qao5fb94wU-leXL-VcIrv75L8767hwOkp8h8fnxwl7wYlQgnLZJcCsfSerncq8SW7ZT8HOvDW-CMMQoISA0hSoeU4QutFVJAk6Ih5wa-bOnv6M9gLynBTWdamEGqBJMXP-XnWe2xsosKsZ-4q9NMXFpk6PdCWzRguBn0t9CJ2hlih0eqirKJI');
+                    "
+                  ></div>
+                </div>
+                <div
+                  class="bg-primary/20 rounded-2xl p-6 flex flex-col justify-center items-start border border-primary/30 backdrop-blur-sm"
+                >
+                  <span class="text-4xl font-black text-white mb-1">5k+</span>
+                  <span class="text-sm text-gray-300">Happy Clients</span>
+                </div>
+              </div>
+            </div>
+            <!-- Decorative blur elements -->
+            <div
+              class="absolute -z-10 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary/20 blur-[100px] rounded-full opacity-50"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section
+      id="contact"
+      class="py-24 px-4 md:px-10 lg:px-40 bg-background-dark"
+    >
+      <div
+        class="layout-container flex h-full grow flex-col bg-background-dark"
+      >
+        <div class="px-4 md:px-10 lg:px-40 flex flex-1 justify-center py-5">
+          <div
+            class="layout-content-container flex flex-col max-w-[1200px] flex-1 gap-6"
+          >
+            <!-- Page Heading -->
+            <div class="flex flex-wrap justify-between gap-3 p-4 pb-0">
+              <div class="flex min-w-72 flex-col gap-3">
+                <h1
+                  class="text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]"
+                >
+                  Get in Touch
+                </h1>
+                <p
+                  class="text-[#b99db9] text-base font-normal leading-normal max-w-xl"
+                >
+                  Experience premium grooming with expert hands. Whether you
+                  have a question about our services or want to book a VIP
+                  session, we are here for you.
+                </p>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 p-4 pt-0">
+              <!-- Left Column: Info & Map -->
+              <div class="lg:col-span-5 flex flex-col gap-6">
+                <!-- Contact Info Grid -->
+                <div
+                  class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3"
+                >
+                  <!-- Phone -->
+                  <div
+                    class="flex flex-row items-center gap-4 rounded-lg border border-[#543b54] bg-[#271c27] p-4 hover:border-primary/50 transition-colors group"
+                  >
+                    <div
+                      class="flex items-center justify-center size-12 rounded-full bg-[#181118] border border-[#543b54] group-hover:border-primary text-primary"
+                    >
+                      <span class="material-symbols-outlined text-[24px]"
+                        >call</span
+                      >
+                    </div>
+                    <div class="flex flex-col">
+                      <h2 class="text-white text-base font-bold leading-tight">
+                        Call Us
+                      </h2>
+                      <p
+                        class="text-[#b99db9] text-sm font-normal leading-normal"
+                      >
+                        01850-555153
+                      </p>
+                    </div>
+                  </div>
+                  <!-- Address -->
+                  <div
+                    class="flex flex-row items-center gap-4 rounded-lg border border-[#543b54] bg-[#271c27] p-4 hover:border-primary/50 transition-colors group"
+                  >
+                    <div
+                      class="flex items-center justify-center size-12 rounded-full bg-[#181118] border border-[#543b54] group-hover:border-primary text-primary"
+                    >
+                      <span class="material-symbols-outlined text-[24px]"
+                        >location_on</span
+                      >
+                    </div>
+                    <div class="flex flex-col">
+                      <h2 class="text-white text-base font-bold leading-tight">
+                        Visit Us
+                      </h2>
+                      <p
+                        class="text-[#b99db9] text-sm font-normal leading-normal"
+                      >
+                        Eastern Pallabi, Mirpur
+                      </p>
+                    </div>
+                  </div>
+                  <!-- Email -->
+                  <div
+                    class="flex flex-row items-center gap-4 rounded-lg border border-[#543b54] bg-[#271c27] p-4 hover:border-primary/50 transition-colors group"
+                  >
+                    <div
+                      class="flex items-center justify-center size-12 rounded-full bg-[#181118] border border-[#543b54] group-hover:border-primary text-primary"
+                    >
+                      <span class="material-symbols-outlined text-[24px]"
+                        >mail</span
+                      >
+                    </div>
+                    <div class="flex flex-col">
+                      <h2 class="text-white text-base font-bold leading-tight">
+                        Email Us
+                      </h2>
+                      <p
+                        class="text-[#b99db9] text-sm font-normal leading-normal"
+                      >
+                        info@groominglounge.com
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Map -->
+                <div
+                  class="w-full h-full min-h-[250px] relative rounded-xl border border-[#543b54] overflow-hidden group"
+                >
+                  <!-- Overlay gradient for map -->
+                  <div
+                    class="absolute inset-0 bg-[#221022]/40 z-10 pointer-events-none group-hover:bg-transparent transition-colors duration-500"
+                  ></div>
+                  <img
+                    alt="Map location of Grooming Lounge"
+                    class="w-full h-full object-cover"
+                    data-alt="Dark map visualization of Mirpur area"
+                    data-location="Mirpur"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC78jtn9oOh6Gs1XhT4yOtSmMkaqRSnJTdrkUNTFbFcfOeTgz1tBTmfW1YG_hm4DnlfZQ-Up2b4KL19BLfBeH4sRo7s87EE-0hm4_EjDbuiuRv7wTnj5G1NdSGtUsdnLyK2iD55ehFEGc20ttODhgVYapRVk_dpELo9RcHJoIVUaDT-GxpLcc3wP2vwgFVROGaDFBRo1HFXLb3QE0jahO_K8RKwtOA2fvXsbh2RRwWb1p0Vt-fw6H04uYwe6Zgqk8LsyDnBGrpHD7M"
+                  />
+                  <div
+                    class="absolute bottom-4 left-4 z-20 bg-[#181118]/90 backdrop-blur-sm px-4 py-2 rounded-lg border border-[#543b54]"
+                  >
+                    <span
+                      class="text-white text-xs font-bold tracking-wide uppercase"
+                      >Locate Us</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Right Column: Contact Form -->
+              <div class="lg:col-span-7 flex flex-col">
+                <div
+                  class="flex-1 rounded-xl border border-[#543b54] bg-[#271c27] p-6 sm:p-8 flex flex-col gap-6 shadow-xl relative overflow-hidden"
+                >
+                  <!-- Decorative glow -->
+                  <div
+                    class="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-[80px]"
+                  ></div>
+                  <div>
+                    <h2
+                      class="text-white text-2xl font-bold leading-tight tracking-[-0.015em]"
+                    >
+                      Send us a Message
+                    </h2>
+                    <p class="text-[#b99db9] text-sm mt-2">
+                      Fill out the form below and our team will get back to you
+                      shortly.
+                    </p>
+                  </div>
+                  <form class="flex flex-col gap-4 relative z-10">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div class="flex flex-col gap-1.5">
+                        <label class="text-white text-sm font-medium"
+                          >Name</label
+                        >
+                        <div class="relative">
+                          <input
+                            class="w-full bg-[#181118] border border-[#543b54] rounded-lg px-4 py-3 text-white placeholder-[#543b54] focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                            placeholder="John Doe"
+                            type="text"
+                          />
+                        </div>
+                      </div>
+                      <div class="flex flex-col gap-1.5">
+                        <label class="text-white text-sm font-medium"
+                          >Phone</label
+                        >
+                        <div class="relative">
+                          <input
+                            class="w-full bg-[#181118] border border-[#543b54] rounded-lg px-4 py-3 text-white placeholder-[#543b54] focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                            placeholder="01850-XXXXXX"
+                            type="tel"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                      <label class="text-white text-sm font-medium"
+                        >Service Interest</label
+                      >
+                      <div class="relative">
+                        <select
+                          class="w-full bg-[#181118] border border-[#543b54] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary appearance-none cursor-pointer transition-all"
+                        >
+                          <option>Hair Styling &amp; Cut</option>
+                          <option>Beard Grooming</option>
+                          <option>Facial Treatment</option>
+                          <option>Full Package</option>
+                        </select>
+                        <div
+                          class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#b99db9]"
+                        >
+                          <span class="material-symbols-outlined"
+                            >expand_more</span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                      <label class="text-white text-sm font-medium"
+                        >Message</label
+                      >
+                      <textarea
+                        class="w-full bg-[#181118] border border-[#543b54] rounded-lg px-4 py-3 text-white placeholder-[#543b54] focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-none transition-all"
+                        placeholder="How can we help you?"
+                        rows="4"
+                      ></textarea>
+                    </div>
+                    <button
+                      class="mt-2 flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-6 bg-gradient-to-r from-primary to-[#8f0b8f] hover:from-[#e32ee3] hover:to-primary text-white text-base font-bold leading-normal tracking-[0.015em] transition-all shadow-lg hover:shadow-primary/25"
+                      type="button"
+                    >
+                      <span>Send Message</span>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-surface-dark border-t border-white/10 pt-16 pb-8">
+      <div class="max-w-[1100px] mx-auto px-4 sm:px-10">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12"
+        >
+          <!-- Brand Info -->
+          <div class="col-span-1 lg:col-span-1">
+            <div class="flex items-center gap-2 mb-4 text-white">
+              <div class="size-6 text-primary">
+                <svg
+                  fill="none"
+                  viewbox="0 0 48 48"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <span class="text-lg font-bold">Grooming Lounge</span>
+            </div>
+            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+              The ultimate destination for modern grooming in Mirpur. Style,
+              luxury, and comfort combined.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors text-white"
+                href="#"
+              >
+                <!-- Facebook Icon placeholder -->
+                <span class="text-xs font-bold">f</span>
+              </a>
+              <a
+                class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition-colors text-white"
+                href="#"
+              >
+                <!-- Instagram Icon placeholder -->
+                <span class="text-xs font-bold">ig</span>
+              </a>
+            </div>
+          </div>
+          <!-- Links -->
+          <div>
+            <h4 class="text-white font-bold mb-6">Quick Links</h4>
+            <ul class="flex flex-col gap-3 text-sm text-gray-400">
+              <li>
+                <a class="hover:text-primary transition-colors" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#services"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#gallery"
+                  >Gallery</a
+                >
+              </li>
+              <li>
+                <a class="hover:text-primary transition-colors" href="#contact"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Contact -->
+          <div>
+            <h4 class="text-white font-bold mb-6">Contact Us</h4>
+            <ul class="flex flex-col gap-4 text-sm text-gray-400">
+              <li class="flex items-start gap-3">
+                <span
+                  class="material-symbols-outlined text-primary text-lg mt-0.5"
+                  >location_on</span
+                >
+                <span>Eastern Pallabi, Mirpur<br />Dhaka, Bangladesh</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-lg"
+                  >call</span
+                >
+                <span>01850-555153</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-primary text-lg"
+                  >mail</span
+                >
+                <span>info@groominglounge.com</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Map Placeholder -->
+          <div
+            class="col-span-1 h-48 w-full rounded-xl overflow-hidden bg-gray-800 relative"
+          >
+            <div
+              class="absolute inset-0 bg-cover bg-center opacity-60"
+              data-alt="Map view showing the location of the salon in Dhaka"
+              data-location="Dhaka"
+              style="
+                background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_SEvWdFjOB8LWLPcQoJWt_BAExdVaZ-QlpINUbnptMusGf-DJpeUmF03GkGfuFUxT2coEAV1cAiv_yyHXYPwMPsCq43xSZ5PNpCjZfBWYhzIrM-fGot9F8AB_sACgzrCbpGXGr31cAJmTT-NGBvYYf98ypmXl34iOT1Z7uMcj9zuvkAs6l3sDqhbjIm-2yy6emOh79ib1DzDBWjY1rksg95Cw8TaK9VLiTnmP1-Ku6v1RUa-NxBJ0bqIHT4BmzOKX1QIOkSYNZ_8');
+              "
+            ></div>
+            <div
+              class="absolute inset-0 flex items-center justify-center bg-black/20 hover:bg-black/10 transition-colors cursor-pointer group"
+            >
+              <button
+                class="bg-white text-black px-4 py-2 rounded-lg text-xs font-bold shadow-lg group-hover:scale-105 transition-transform flex items-center gap-1"
+              >
+                <span class="material-symbols-outlined text-sm">map</span>
+                View on Map
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500"
+        >
+          <p>© 2023 Grooming Lounge Lifestyle Salon. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a class="hover:text-white" href="#">Privacy Policy</a>
+            <a class="hover:text-white" href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Floating Action Button for Mobile -->
+    <div class="fixed bottom-6 right-6 md:hidden z-40">
+      <button
+        class="bg-primary text-white p-4 rounded-full shadow-[0_4px_14px_rgba(212,17,212,0.5)] flex items-center justify-center"
+      >
+        <span class="material-symbols-outlined">calendar_add_on</span>
+      </button>
+    </div>
+  </body>
+</html>

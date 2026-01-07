@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services - Grooming Lounge Lifestyle Salon</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d411d4",
+                        "primary-dark": "#a00da0",
+                        "background-light": "#f8f6f8",
+                        "background-dark": "#120c12", // Even darker for contrast
+                        "surface-dark": "#1e161e",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-[#392839] bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center justify-between px-6 py-4 lg:px-20">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-2xl">content_cut</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-white">Grooming Lounge</h2>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6">
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-white" href="#">Services</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Stylists</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">About</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-gradient-to-r from-primary to-primary-dark hover:brightness-110 transition-all text-white px-5 py-2.5 rounded-xl text-sm font-bold shadow-[0_0_15px_rgba(212,17,212,0.3)]">
+                        Book Now
+                    </button>
+</div>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col">
+<!-- Page Heading & Intro -->
+<section class="relative px-6 py-16 lg:px-20 lg:py-24">
+<!-- Background decorative elements -->
+<div class="absolute top-0 right-0 -z-10 h-[500px] w-[500px] translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-[100px]"></div>
+<div class="absolute bottom-0 left-0 -z-10 h-[300px] w-[300px] -translate-x-1/2 translate-y-1/2 rounded-full bg-blue-500/5 blur-[100px]"></div>
+<div class="mx-auto max-w-5xl text-center">
+<h1 class="mb-6 text-4xl font-black leading-tight tracking-tight text-white md:text-6xl lg:text-7xl">
+                        Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">Professional</span> Services
+                    </h1>
+<p class="mx-auto max-w-2xl text-lg text-gray-400 md:text-xl">
+                        Experience the art of grooming with our expert stylists. We combine modern techniques with luxury care to redefine your style.
+                    </p>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="px-6 pb-20 lg:px-20">
+<div class="mx-auto max-w-6xl">
+<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+<!-- Service 1 -->
+<div class="group relative overflow-hidden rounded-2xl border border-[#392839] bg-surface-dark p-8 transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_10px_40px_-10px_rgba(212,17,212,0.15)]">
+<div class="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-[#2a1f2a] text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">content_cut</span>
+</div>
+<h3 class="mb-3 text-xl font-bold text-white">Precision Haircuts</h3>
+<p class="text-gray-400 leading-relaxed">Trendy, classic, and custom styles for men and women. Tailored to your face shape and lifestyle.</p>
+</div>
+<!-- Service 2 -->
+<div class="group relative overflow-hidden rounded-2xl border border-[#392839] bg-surface-dark p-8 transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_10px_40px_-10px_rgba(212,17,212,0.15)]">
+<div class="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-[#2a1f2a] text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">palette</span>
+</div>
+<h3 class="mb-3 text-xl font-bold text-white">Hair Styling &amp; Coloring</h3>
+<p class="text-gray-400 leading-relaxed">Modern colors, highlights, and expert styling. From subtle balayage to bold fashion shades.</p>
+</div>
+<!-- Service 3 -->
+<div class="group relative overflow-hidden rounded-2xl border border-[#392839] bg-surface-dark p-8 transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_10px_40px_-10px_rgba(212,17,212,0.15)]">
+<div class="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-[#2a1f2a] text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">health_and_beauty</span>
+</div>
+<h3 class="mb-3 text-xl font-bold text-white">Hair Treatments</h3>
+<p class="text-gray-400 leading-relaxed">Repair, smoothening, and rejuvenation treatments. Restore your hair's natural shine and strength.</p>
+</div>
+<!-- Service 4 -->
+<div class="group relative overflow-hidden rounded-2xl border border-[#392839] bg-surface-dark p-8 transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_10px_40px_-10px_rgba(212,17,212,0.15)]">
+<div class="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-[#2a1f2a] text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">face</span>
+</div>
+<h3 class="mb-3 text-xl font-bold text-white">Beard &amp; Grooming Services</h3>
+<p class="text-gray-400 leading-relaxed">Clean, sharp, and well-defined looks. Includes hot towel shaves and beard sculpting.</p>
+</div>
+<!-- Service 5 -->
+<div class="group relative overflow-hidden rounded-2xl border border-[#392839] bg-surface-dark p-8 transition-all hover:-translate-y-1 hover:border-primary/50 hover:shadow-[0_10px_40px_-10px_rgba(212,17,212,0.15)]">
+<div class="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-[#2a1f2a] text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h3 class="mb-3 text-xl font-bold text-white">Relaxing Care Services</h3>
+<p class="text-gray-400 leading-relaxed">Designed to refresh your look and confidence. Facials, head massages, and express care.</p>
+</div>
+<!-- Decorative / Filler Card -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#2a1f2a] to-surface-dark p-8 flex flex-col justify-center items-center text-center border border-[#392839]">
+<div class="mb-4 text-primary opacity-50">
+<span class="material-symbols-outlined text-5xl">stars</span>
+</div>
+<h3 class="text-lg font-bold text-white mb-2">Premium Experience</h3>
+<p class="text-sm text-gray-400">Ask about our membership packages.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative px-6 py-24 lg:px-20 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#2a1f2a]/50 pointer-events-none"></div>
+<div class="mx-auto max-w-4xl rounded-3xl bg-surface-dark border border-[#392839] p-8 md:p-12 lg:p-16 text-center relative overflow-hidden">
+<!-- Glow effect inside card -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-64 bg-primary/20 blur-[80px] rounded-full"></div>
+<h2 class="relative z-10 mb-6 text-3xl font-black tracking-tight text-white md:text-5xl">
+                        Ready to Transform Your Look?
+                    </h2>
+<p class="relative z-10 mx-auto mb-10 max-w-2xl text-lg text-gray-400">
+                        Book your appointment today and experience premium grooming with expert hands at Grooming Lounge.
+                    </p>
+<div class="relative z-10 flex flex-col items-center justify-center gap-6">
+<button class="w-full max-w-xs transform bg-gradient-to-r from-primary to-primary-dark px-8 py-4 text-lg font-bold text-white shadow-lg transition-all hover:scale-105 hover:shadow-primary/40 rounded-xl">
+                            Book Now
+                        </button>
+<div class="flex flex-col gap-3 text-gray-300 md:flex-row md:gap-8 mt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-medium">01850-555153</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="font-medium">Eastern Pallabi, Mirpur</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="border-t border-[#392839] bg-background-dark py-12">
+<div class="px-6 lg:px-20">
+<div class="flex flex-col items-center justify-between gap-6 md:flex-row">
+<div class="flex items-center gap-2 text-white/50">
+<span class="text-sm">© 2024 Grooming Lounge Lifestyle Salon.</span>
+</div>
+<div class="flex gap-6">
+<a class="text-gray-400 transition-colors hover:text-primary" href="#">
+<span class="sr-only">Facebook</span>
+<!-- Mock Facebook Icon -->
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path></svg>
+</a>
+<a class="text-gray-400 transition-colors hover:text-primary" href="#">
+<span class="sr-only">Instagram</span>
+<!-- Mock Instagram Icon -->
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.468 2.93c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"></path></svg>
+</a>
+<a class="text-gray-400 transition-colors hover:text-primary" href="#">
+<span class="sr-only">Twitter</span>
+<!-- Mock Twitter Icon -->
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg>
+</a>
+</div>
+<div class="flex gap-6 text-sm text-gray-500">
+<a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
